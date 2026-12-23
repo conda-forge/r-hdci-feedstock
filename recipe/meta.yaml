@@ -3,7 +3,7 @@
 
 package:
   name: r-hdci
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7fb6f89df772fe8feb9e3e00e567600318b9ec16059c4c20acfef93549d9ab73
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
